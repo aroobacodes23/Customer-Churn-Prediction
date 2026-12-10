@@ -184,12 +184,7 @@ The application will open in your browser.
 
 **GitHub:** https://github.com/aroobacodes23/Customer-Churn-Prediction
 
-## Future Improvements
 
-- Improve prediction performance through additional model optimization.
-- Introduce more advanced customer segmentation techniques.
-- Add interactive analytics and customer retention insights.
-- Deploy the application online for wider accessibility.
 
 ## Conclusion
 
@@ -197,4 +192,4 @@ Customer Churn Prediction demonstrates how machine learning can be used to analy
 
 ---
 
-**Developed as a Machine Learning Semester Project.**
+
