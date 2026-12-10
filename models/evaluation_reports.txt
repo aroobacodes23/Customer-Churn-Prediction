@@ -1,0 +1,36 @@
+
+==================================================
+Logistic Regression
+==================================================
+              precision    recall  f1-score   support
+
+ Not Churned       0.90      0.72      0.80      1035
+     Churned       0.50      0.78      0.61       374
+
+    accuracy                           0.74      1409
+   macro avg       0.70      0.75      0.71      1409
+weighted avg       0.80      0.74      0.75      1409
+
+==================================================
+Decision Tree
+==================================================
+              precision    recall  f1-score   support
+
+ Not Churned       0.90      0.72      0.80      1035
+     Churned       0.50      0.77      0.61       374
+
+    accuracy                           0.74      1409
+   macro avg       0.70      0.75      0.70      1409
+weighted avg       0.79      0.74      0.75      1409
+
+==================================================
+Random Forest
+==================================================
+              precision    recall  f1-score   support
+
+ Not Churned       0.87      0.83      0.85      1035
+     Churned       0.58      0.66      0.61       374
+
+    accuracy                           0.78      1409
+   macro avg       0.72      0.74      0.73      1409
+weighted avg       0.79      0.78      0.79      1409

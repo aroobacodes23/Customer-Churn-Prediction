@@ -1,0 +1,46 @@
+Feature,Importance
+num__tenure,0.12556662013966835
+num__TotalCharges,0.1159344924322931
+cat__Contract_Month-to-month,0.09423098716323931
+num__MonthlyCharges,0.0936834004793881
+cat__OnlineSecurity_No,0.0503664407641044
+cat__Contract_Two year,0.047114017650293896
+cat__TechSupport_No,0.04203735612244078
+cat__InternetService_Fiber optic,0.03705140551734373
+cat__PaymentMethod_Electronic check,0.031757078442230816
+cat__OnlineBackup_No,0.018353346308083926
+cat__Contract_One year,0.01630687635002967
+cat__InternetService_DSL,0.014551404344904222
+cat__PaperlessBilling_Yes,0.014319968680635217
+cat__DeviceProtection_No,0.013873233269381113
+cat__PaperlessBilling_No,0.013826374996204116
+cat__gender_Male,0.013409289153201774
+cat__gender_Female,0.013357574438365724
+cat__OnlineSecurity_Yes,0.01257661550592541
+num__SeniorCitizen,0.012327611585570924
+cat__Partner_Yes,0.011846917813531794
+cat__TechSupport_Yes,0.011800556845723877
+cat__PaymentMethod_Credit card (automatic),0.011748172241054957
+cat__PaymentMethod_Bank transfer (automatic),0.011408678221514972
+cat__Partner_No,0.011203385428940478
+cat__Dependents_Yes,0.011145541289439929
+cat__Dependents_No,0.011111556689783324
+cat__MultipleLines_No,0.011109503472416548
+cat__StreamingMovies_Yes,0.010546190877908822
+cat__OnlineBackup_Yes,0.01037129492337597
+cat__MultipleLines_Yes,0.010349277962937154
+cat__StreamingTV_Yes,0.0100575194289934
+cat__PaymentMethod_Mailed check,0.009865187609555542
+cat__StreamingTV_No,0.009677687497801535
+cat__StreamingMovies_No,0.00952568399984739
+cat__DeviceProtection_Yes,0.008742824673766275
+cat__StreamingMovies_No internet service,0.008712698533068405
+cat__InternetService_No,0.007014277954675226
+cat__TechSupport_No internet service,0.006271162702633736
+cat__StreamingTV_No internet service,0.004969547802340093
+cat__DeviceProtection_No internet service,0.003928831713868713
+cat__OnlineSecurity_No internet service,0.003907350375463614
+cat__OnlineBackup_No internet service,0.003758809419409996
+cat__MultipleLines_No phone service,0.0036494730789070453
+cat__PhoneService_Yes,0.0033429932163841765
+cat__PhoneService_No,0.0032907828833525
